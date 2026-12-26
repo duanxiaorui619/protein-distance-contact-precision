@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite Rui Duan, this study and the software version you used."
+title: "Code and data for Lower distance loss can coincide with lower precision in long-range protein contact prediction"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/duanxiaorui619/protein-distance-contact-precision"
+url: "https://github.com/duanxiaorui619/protein-distance-contact-precision/releases/tag/v1.0.0"
+authors:
+  - family-names: Duan
+    given-names: Rui
+    orcid: "https://orcid.org/0009-0002-4968-3546"
+    affiliation: "College of Chemistry, Beijing Normal University, Beijing, China"
+keywords:
+  - protein distance prediction
+  - contact precision
+  - distograms
+  - reproducibility

@@ -1,0 +1,4 @@
+number,role,sample_id,pdb,chain,length,resolved,long_contacts,slots,mean_A,mean_B,mean_full,mean_constant,map_seed,map_hits_fullAA,map_frac_fullAA,map_hits_constant,map_frac_constant
+1,typical,6ANZ_A,6ANZ,A,146,144,107,29,0.010610413339701807,2.0689655172413794,0.6,0.0,20261023,1.0,0,0.0,0
+2,opposite,6QRL_A,6QRL,A,130,123,119,26,-0.0423440544316378,-13.846153846153847,0.6,4.2,20261023,0.0,0,7.0,0
+3,same,7AD7_C,7AD7,C,52,52,35,10,-0.014136061404103107,28.0,3.6,0.8,20261023,3.0,0,0.0,0
